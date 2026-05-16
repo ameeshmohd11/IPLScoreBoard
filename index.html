@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPL Scoreboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <h1>IPL Live Scoreboard</h1>
+        <p>Catch the latest match action, team scores, and standing updates in one energetic dashboard.</p>
+      </div>
+      <div class="hero-card">
+        <span class="tag">Live Match</span>
+        <h2>MI vs CSK</h2>
+        <p>Chennai Super Kings need 55 runs in 40 balls. Rohit Sharma leads the chase with power hitting.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="scoreboard">
+        <div class="team-card team-left">
+          <div class="team-name">Mumbai Indians</div>
+          <div class="team-score">150/6</div>
+          <div class="team-detail">20 overs</div>
+        </div>
+
+        <div class="match-status">
+          <div class="live-pill">
+            <span class="live-dot"></span>
+            Live Update
+          </div>
+          <div class="status-pill" id="inningsText">2nd Inning</div>
+          <div class="status-text" id="statusText">CSK need 55 from 40 balls • 5 wickets remaining</div>
+          <div class="connection-status" id="connectionStatus">Connecting to live feed...</div>
+        </div>
+
+        <div class="team-card team-right">
+          <div class="team-name">Chennai Super Kings</div>
+          <div class="team-score" id="chennaiScore">96/5</div>
+          <div class="team-detail" id="chennaiDetail">10.2 overs</div>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <h2>Top Batsmen</h2>
+          <ul id="batsmenList">
+            <li>Rohit Sharma - 42 (28)</li>
+            <li>Faf du Plessis - 36 (21)</li>
+            <li>Debutant Alarm - 14 (8)</li>
+          </ul>
+        </article>
+
+        <article class="stat-card">
+          <h2>Top Bowlers</h2>
+          <ul id="bowlersList">
+            <li>Jasprit Bumrah - 2/25 (4)</li>
+            <li>Ravindra Jadeja - 1/18 (3)</li>
+            <li>Trent Boult - 1/30 (4)</li>
+          </ul>
+        </article>
+
+        <article class="stat-card wide-card">
+          <h2>Match Highlights</h2>
+          <p id="highlightText">CSK started steadily, but MI rotated the strike well and picked wickets in the middle overs. The game is tense and heading toward a finish.</p>
+        </article>
+      </section>
+
+      <section class="points-table">
+        <h2>Points Table</h2>
+        <div class="table-row header-row">
+          <span>Team</span>
+          <span>Played</span>
+          <span>Won</span>
+          <span>Pts</span>
+        </div>
+        <div class="table-row">
+          <span>Mumbai Indians</span>
+          <span>10</span>
+          <span>7</span>
+          <span>14</span>
+        </div>
+        <div class="table-row">
+          <span>Chennai Super Kings</span>
+          <span>10</span>
+          <span>6</span>
+          <span>12</span>
+        </div>
+        <div class="table-row">
+          <span>Royal Challengers Bangalore</span>
+          <span>10</span>
+          <span>5</span>
+          <span>10</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Refresh the page to imagine a new score update. This design is made with HTML and CSS only.</p>
+    </footer>
+  </div>
+</body>
+</html>
